@@ -278,3 +278,4 @@
 0.0.0.0 hits.seeyoufarm.com
 0.0.0.0 macro.adnami.io
 0.0.0.0 external.simpleanalytics.com
+0.0.0.0 auth.xhamster.com
