@@ -42,3 +42,5 @@ mmx-ds.cdn.whatsapp.net
 cdn.cookielaw.org	
 web.whatsapp.com
 yt3.ggpht.com
+my.dhlecommerce.nl
+www.dhlecommerce.nl
